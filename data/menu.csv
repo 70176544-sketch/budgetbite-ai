@@ -1,0 +1,449 @@
+restaurant,area,latitude,longitude,restaurant_type,food_name,description,category,price_pkr,portion_size,serves_persons
+Johar Town Sample Budget Eatery 1,Johar Town,31.473046,74.2614,Budget Eatery,Large Pizza,large family chicken cheese pizza,Fast Food,1610,Family,4
+Johar Town Sample Budget Eatery 1,Johar Town,31.473046,74.2614,Budget Eatery,Small Pizza,small cheese chicken pizza personal pan,Fast Food,530,Small,1
+Johar Town Sample Budget Eatery 1,Johar Town,31.473046,74.2614,Budget Eatery,Loaded Fries,fries cheese chicken sauce jalapeno loaded,Fast Food,370,Large,2
+Johar Town Sample Budget Eatery 1,Johar Town,31.473046,74.2614,Budget Eatery,Aloo Paratha,potato stuffed paratha with yogurt,Pakistani,140,Regular,1
+Johar Town Sample Budget Eatery 1,Johar Town,31.473046,74.2614,Budget Eatery,Haleem,slow cooked wheat lentil and meat haleem,Pakistani,210,Regular,1
+Johar Town Sample Budget Eatery 1,Johar Town,31.473046,74.2614,Budget Eatery,Cold Drink 345ml,chilled soft drink can soda,Drinks,90,Small,1
+Johar Town Sample Budget Eatery 1,Johar Town,31.473046,74.2614,Budget Eatery,Mutton Biryani,spicy mutton rice biryani with raita,Pakistani,350,Regular,1
+Johar Town Sample Budget Eatery 1,Johar Town,31.473046,74.2614,Budget Eatery,Samosa Chaat,samosa chaat yogurt chutney chickpeas,Snacks,190,Regular,1
+Johar Town Sample Budget Eatery 1,Johar Town,31.473046,74.2614,Budget Eatery,Daal Chawal,lentil daal with boiled rice and salad,Pakistani,170,Regular,1
+Johar Town Sample Budget Eatery 1,Johar Town,31.473046,74.2614,Budget Eatery,Chicken Pulao,mild rice chicken pulao with salad,Pakistani,210,Regular,1
+Johar Town Sample Budget Eatery 1,Johar Town,31.473046,74.2614,Budget Eatery,Cold Coffee,iced cold coffee milk cream,Drinks,300,Regular,1
+Johar Town Sample Budget Eatery 1,Johar Town,31.473046,74.2614,Budget Eatery,Paratha Roll,chicken paratha roll spicy sauce onion,Fast Food,180,Regular,1
+Johar Town Sample Budget Eatery 1,Johar Town,31.473046,74.2614,Budget Eatery,Brownie with Ice Cream,chocolate brownie vanilla ice cream dessert,Desserts,360,Regular,1
+Johar Town Sample Budget Eatery 1,Johar Town,31.473046,74.2614,Budget Eatery,Medium Pizza,medium chicken cheese pizza sharing,Fast Food,1020,Large,2
+Johar Town Sample Cafe 2,Johar Town,31.460153,74.269918,Cafe,Chicken Manchurian,chicken manchurian sweet spicy sauce rice,Chinese,580,Regular,1
+Johar Town Sample Cafe 2,Johar Town,31.460153,74.269918,Cafe,Family Ice Cream Tub,ice cream tub for family sharing dessert,Desserts,1100,Family,4
+Johar Town Sample Cafe 2,Johar Town,31.460153,74.269918,Cafe,Family Drink 1.5L,large soft drink bottle for family,Drinks,280,Family,4
+Johar Town Sample Cafe 2,Johar Town,31.460153,74.269918,Cafe,Medium Pizza,medium chicken cheese pizza sharing,Fast Food,1450,Large,2
+Johar Town Sample Cafe 2,Johar Town,31.460153,74.269918,Cafe,Daal Chawal,lentil daal with boiled rice and salad,Pakistani,230,Regular,1
+Johar Town Sample Cafe 2,Johar Town,31.460153,74.269918,Cafe,Pakora Plate,fried vegetable pakora mint chutney,Snacks,280,Large,2
+Johar Town Sample Cafe 2,Johar Town,31.460153,74.269918,Cafe,Cold Drink 345ml,chilled soft drink can soda,Drinks,110,Small,1
+Johar Town Sample Cafe 2,Johar Town,31.460153,74.269918,Cafe,Nihari,beef nihari gravy with naan,Pakistani,520,Regular,1
+Johar Town Sample Cafe 2,Johar Town,31.460153,74.269918,Cafe,Family Chinese Platter,fried rice chowmein manchurian family platter,Chinese,2550,Family,4
+Johar Town Sample Cafe 2,Johar Town,31.460153,74.269918,Cafe,Mutton Biryani,spicy mutton rice biryani with raita,Pakistani,450,Regular,1
+Johar Town Sample Cafe 2,Johar Town,31.460153,74.269918,Cafe,Family Burger Deal,four burgers fries drinks family deal,Fast Food,2160,Family,4
+Johar Town Sample Cafe 2,Johar Town,31.460153,74.269918,Cafe,Hakka Noodles,hakka noodles chicken cabbage carrot sauce,Chinese,590,Regular,1
+Johar Town Sample Cafe 2,Johar Town,31.460153,74.269918,Cafe,Chicken Shawarma,chicken shawarma wrap garlic sauce fries,Fast Food,310,Regular,1
+Johar Town Sample Cafe 2,Johar Town,31.460153,74.269918,Cafe,Cheesecake Slice,baked cheesecake slice sweet dessert,Desserts,620,Regular,1
+Johar Town Sample Restaurant 3,Johar Town,31.459414,74.276039,Restaurant,Cold Drink 345ml,chilled soft drink can soda,Drinks,100,Small,1
+Johar Town Sample Restaurant 3,Johar Town,31.459414,74.276039,Restaurant,Small Pizza,small cheese chicken pizza personal pan,Fast Food,600,Small,1
+Johar Town Sample Restaurant 3,Johar Town,31.459414,74.276039,Restaurant,Zinger Burger,crispy fried chicken burger with fries sauce,Fast Food,540,Regular,1
+Johar Town Sample Restaurant 3,Johar Town,31.459414,74.276039,Restaurant,Pakora Plate,fried vegetable pakora mint chutney,Snacks,260,Large,2
+Johar Town Sample Restaurant 3,Johar Town,31.459414,74.276039,Restaurant,Family Chinese Platter,fried rice chowmein manchurian family platter,Chinese,2060,Family,4
+Johar Town Sample Restaurant 3,Johar Town,31.459414,74.276039,Restaurant,Large Pizza,large family chicken cheese pizza,Fast Food,2010,Family,4
+Johar Town Sample Restaurant 3,Johar Town,31.459414,74.276039,Restaurant,Fresh Lime Soda,fresh lime soda sweet salty drink,Drinks,160,Regular,1
+Johar Town Sample Restaurant 3,Johar Town,31.459414,74.276039,Restaurant,Loaded Fries,fries cheese chicken sauce jalapeno loaded,Fast Food,470,Large,2
+Johar Town Sample Restaurant 3,Johar Town,31.459414,74.276039,Restaurant,Chicken Chowmein,noodles chicken vegetables chowmein sauce,Chinese,480,Regular,1
+Johar Town Sample Restaurant 3,Johar Town,31.459414,74.276039,Restaurant,Chicken Karahi Half,chicken karahi cooked in tomato ginger gravy,Pakistani,960,Large,2
+Johar Town Sample Restaurant 3,Johar Town,31.459414,74.276039,Restaurant,Mango Shake,mango milk shake sweet creamy,Drinks,300,Regular,1
+Johar Town Sample Restaurant 3,Johar Town,31.459414,74.276039,Restaurant,Daal Chawal,lentil daal with boiled rice and salad,Pakistani,200,Regular,1
+Johar Town Sample Restaurant 3,Johar Town,31.459414,74.276039,Restaurant,Cold Coffee,iced cold coffee milk cream,Drinks,350,Regular,1
+Johar Town Sample Restaurant 3,Johar Town,31.459414,74.276039,Restaurant,Chicken Shawarma,chicken shawarma wrap garlic sauce fries,Fast Food,270,Regular,1
+Johar Town Sample Fast Food Outlet 4,Johar Town,31.479248,74.270386,Fast Food Outlet,Loaded Fries,fries cheese chicken sauce jalapeno loaded,Fast Food,460,Large,2
+Johar Town Sample Fast Food Outlet 4,Johar Town,31.479248,74.270386,Fast Food Outlet,Aloo Paratha,potato stuffed paratha with yogurt,Pakistani,150,Regular,1
+Johar Town Sample Fast Food Outlet 4,Johar Town,31.479248,74.270386,Fast Food Outlet,Dahi Bhallay,yogurt dahi bhallay chutney chaat masala,Snacks,230,Regular,1
+Johar Town Sample Fast Food Outlet 4,Johar Town,31.479248,74.270386,Fast Food Outlet,Chicken Samosa 4 Pc,crispy chicken samosa snack,Snacks,270,Large,2
+Johar Town Sample Fast Food Outlet 4,Johar Town,31.479248,74.270386,Fast Food Outlet,Mutton Biryani,spicy mutton rice biryani with raita,Pakistani,380,Regular,1
+Johar Town Sample Fast Food Outlet 4,Johar Town,31.479248,74.270386,Fast Food Outlet,Chicken Karahi Half,chicken karahi cooked in tomato ginger gravy,Pakistani,1030,Large,2
+Johar Town Sample Fast Food Outlet 4,Johar Town,31.479248,74.270386,Fast Food Outlet,Nihari,beef nihari gravy with naan,Pakistani,480,Regular,1
+Johar Town Sample Fast Food Outlet 4,Johar Town,31.479248,74.270386,Fast Food Outlet,Family BBQ Platter,mixed barbecue kebab tikka platter for sharing,Pakistani,2280,Family,4
+Johar Town Sample Fast Food Outlet 4,Johar Town,31.479248,74.270386,Fast Food Outlet,Zinger Burger,crispy fried chicken burger with fries sauce,Fast Food,440,Regular,1
+Johar Town Sample Fast Food Outlet 4,Johar Town,31.479248,74.270386,Fast Food Outlet,Samosa Chaat,samosa chaat yogurt chutney chickpeas,Snacks,210,Regular,1
+Johar Town Sample Fast Food Outlet 4,Johar Town,31.479248,74.270386,Fast Food Outlet,Chicken Karahi Full,full chicken karahi for family sharing,Pakistani,1620,Family,4
+Johar Town Sample Fast Food Outlet 4,Johar Town,31.479248,74.270386,Fast Food Outlet,Family Chinese Platter,fried rice chowmein manchurian family platter,Chinese,2020,Family,4
+Johar Town Sample Fast Food Outlet 4,Johar Town,31.479248,74.270386,Fast Food Outlet,Brownie with Ice Cream,chocolate brownie vanilla ice cream dessert,Desserts,460,Regular,1
+Johar Town Sample Fast Food Outlet 4,Johar Town,31.479248,74.270386,Fast Food Outlet,Chicken Wings 6 Pc,fried chicken wings spicy sauce,Fast Food,570,Large,2
+Gulberg Sample Budget Eatery 1,Gulberg,31.51952,74.338421,Budget Eatery,Dahi Bhallay,yogurt dahi bhallay chutney chaat masala,Snacks,150,Regular,1
+Gulberg Sample Budget Eatery 1,Gulberg,31.51952,74.338421,Budget Eatery,Beef Smash Burger,beef burger cheese lettuce burger sauce,Fast Food,630,Regular,1
+Gulberg Sample Budget Eatery 1,Gulberg,31.51952,74.338421,Budget Eatery,Family Ice Cream Tub,ice cream tub for family sharing dessert,Desserts,860,Family,4
+Gulberg Sample Budget Eatery 1,Gulberg,31.51952,74.338421,Budget Eatery,Haleem,slow cooked wheat lentil and meat haleem,Pakistani,240,Regular,1
+Gulberg Sample Budget Eatery 1,Gulberg,31.51952,74.338421,Budget Eatery,Chicken Wings 6 Pc,fried chicken wings spicy sauce,Fast Food,420,Large,2
+Gulberg Sample Budget Eatery 1,Gulberg,31.51952,74.338421,Budget Eatery,Brownie with Ice Cream,chocolate brownie vanilla ice cream dessert,Desserts,350,Regular,1
+Gulberg Sample Budget Eatery 1,Gulberg,31.51952,74.338421,Budget Eatery,Chicken Shawarma,chicken shawarma wrap garlic sauce fries,Fast Food,240,Regular,1
+Gulberg Sample Budget Eatery 1,Gulberg,31.51952,74.338421,Budget Eatery,Family BBQ Platter,mixed barbecue kebab tikka platter for sharing,Pakistani,2130,Family,4
+Gulberg Sample Budget Eatery 1,Gulberg,31.51952,74.338421,Budget Eatery,Hakka Noodles,hakka noodles chicken cabbage carrot sauce,Chinese,380,Regular,1
+Gulberg Sample Budget Eatery 1,Gulberg,31.51952,74.338421,Budget Eatery,Zinger Burger,crispy fried chicken burger with fries sauce,Fast Food,390,Regular,1
+Gulberg Sample Budget Eatery 1,Gulberg,31.51952,74.338421,Budget Eatery,Mint Margarita,mint lemon soda refreshing drink,Drinks,140,Regular,1
+Gulberg Sample Budget Eatery 1,Gulberg,31.51952,74.338421,Budget Eatery,Chicken Biryani,spicy rice chicken biryani with raita,Pakistani,260,Regular,1
+Gulberg Sample Budget Eatery 1,Gulberg,31.51952,74.338421,Budget Eatery,Chicken Chowmein,noodles chicken vegetables chowmein sauce,Chinese,420,Regular,1
+Gulberg Sample Budget Eatery 1,Gulberg,31.51952,74.338421,Budget Eatery,Small Pizza,small cheese chicken pizza personal pan,Fast Food,480,Small,1
+Gulberg Sample Cafe 2,Gulberg,31.509907,74.345295,Cafe,Medium Pizza,medium chicken cheese pizza sharing,Fast Food,1210,Large,2
+Gulberg Sample Cafe 2,Gulberg,31.509907,74.345295,Cafe,Mint Margarita,mint lemon soda refreshing drink,Drinks,200,Regular,1
+Gulberg Sample Cafe 2,Gulberg,31.509907,74.345295,Cafe,Family Drink 1.5L,large soft drink bottle for family,Drinks,260,Family,4
+Gulberg Sample Cafe 2,Gulberg,31.509907,74.345295,Cafe,Samosa Chaat,samosa chaat yogurt chutney chickpeas,Snacks,220,Regular,1
+Gulberg Sample Cafe 2,Gulberg,31.509907,74.345295,Cafe,Paratha Roll,chicken paratha roll spicy sauce onion,Fast Food,240,Regular,1
+Gulberg Sample Cafe 2,Gulberg,31.509907,74.345295,Cafe,Cold Drink 345ml,chilled soft drink can soda,Drinks,110,Small,1
+Gulberg Sample Cafe 2,Gulberg,31.509907,74.345295,Cafe,Chicken Shawarma,chicken shawarma wrap garlic sauce fries,Fast Food,300,Regular,1
+Gulberg Sample Cafe 2,Gulberg,31.509907,74.345295,Cafe,Chicken Wings 6 Pc,fried chicken wings spicy sauce,Fast Food,550,Large,2
+Gulberg Sample Cafe 2,Gulberg,31.509907,74.345295,Cafe,Chicken Corn Soup,chicken corn soup egg pepper,Chinese,320,Small,1
+Gulberg Sample Cafe 2,Gulberg,31.509907,74.345295,Cafe,Hakka Noodles,hakka noodles chicken cabbage carrot sauce,Chinese,620,Regular,1
+Gulberg Sample Cafe 2,Gulberg,31.509907,74.345295,Cafe,Gol Gappay,crispy gol gappay tangy water chickpeas,Snacks,190,Regular,1
+Gulberg Sample Cafe 2,Gulberg,31.509907,74.345295,Cafe,Cheesecake Slice,baked cheesecake slice sweet dessert,Desserts,550,Regular,1
+Gulberg Sample Cafe 2,Gulberg,31.509907,74.345295,Cafe,Nihari,beef nihari gravy with naan,Pakistani,550,Regular,1
+Gulberg Sample Cafe 2,Gulberg,31.509907,74.345295,Cafe,Chicken Samosa 4 Pc,crispy chicken samosa snack,Snacks,260,Large,2
+Gulberg Sample Restaurant 3,Gulberg,31.501675,74.354552,Restaurant,Mango Shake,mango milk shake sweet creamy,Drinks,350,Regular,1
+Gulberg Sample Restaurant 3,Gulberg,31.501675,74.354552,Restaurant,Family Ice Cream Tub,ice cream tub for family sharing dessert,Desserts,860,Family,4
+Gulberg Sample Restaurant 3,Gulberg,31.501675,74.354552,Restaurant,Fries,salted french fries ketchup,Snacks,200,Regular,1
+Gulberg Sample Restaurant 3,Gulberg,31.501675,74.354552,Restaurant,Small Pizza,small cheese chicken pizza personal pan,Fast Food,670,Small,1
+Gulberg Sample Restaurant 3,Gulberg,31.501675,74.354552,Restaurant,Brownie with Ice Cream,chocolate brownie vanilla ice cream dessert,Desserts,430,Regular,1
+Gulberg Sample Restaurant 3,Gulberg,31.501675,74.354552,Restaurant,Spring Rolls,crispy vegetable chicken spring rolls,Chinese,340,Large,2
+Gulberg Sample Restaurant 3,Gulberg,31.501675,74.354552,Restaurant,Chicken Shawarma,chicken shawarma wrap garlic sauce fries,Fast Food,290,Regular,1
+Gulberg Sample Restaurant 3,Gulberg,31.501675,74.354552,Restaurant,Haleem,slow cooked wheat lentil and meat haleem,Pakistani,240,Regular,1
+Gulberg Sample Restaurant 3,Gulberg,31.501675,74.354552,Restaurant,Cheesecake Slice,baked cheesecake slice sweet dessert,Desserts,500,Regular,1
+Gulberg Sample Restaurant 3,Gulberg,31.501675,74.354552,Restaurant,Samosa Chaat,samosa chaat yogurt chutney chickpeas,Snacks,220,Regular,1
+Gulberg Sample Restaurant 3,Gulberg,31.501675,74.354552,Restaurant,Chicken Manchurian,chicken manchurian sweet spicy sauce rice,Chinese,540,Regular,1
+Gulberg Sample Restaurant 3,Gulberg,31.501675,74.354552,Restaurant,Cold Drink 345ml,chilled soft drink can soda,Drinks,100,Small,1
+Gulberg Sample Restaurant 3,Gulberg,31.501675,74.354552,Restaurant,Family Drink 1.5L,large soft drink bottle for family,Drinks,230,Family,4
+Gulberg Sample Restaurant 3,Gulberg,31.501675,74.354552,Restaurant,Loaded Fries,fries cheese chicken sauce jalapeno loaded,Fast Food,470,Large,2
+Gulberg Sample Fast Food Outlet 4,Gulberg,31.500309,74.351493,Fast Food Outlet,Fresh Lime Soda,fresh lime soda sweet salty drink,Drinks,140,Regular,1
+Gulberg Sample Fast Food Outlet 4,Gulberg,31.500309,74.351493,Fast Food Outlet,Haleem,slow cooked wheat lentil and meat haleem,Pakistani,250,Regular,1
+Gulberg Sample Fast Food Outlet 4,Gulberg,31.500309,74.351493,Fast Food Outlet,Chicken Karahi Half,chicken karahi cooked in tomato ginger gravy,Pakistani,1090,Large,2
+Gulberg Sample Fast Food Outlet 4,Gulberg,31.500309,74.351493,Fast Food Outlet,Cold Drink 345ml,chilled soft drink can soda,Drinks,100,Small,1
+Gulberg Sample Fast Food Outlet 4,Gulberg,31.500309,74.351493,Fast Food Outlet,Chicken Biryani,spicy rice chicken biryani with raita,Pakistani,310,Regular,1
+Gulberg Sample Fast Food Outlet 4,Gulberg,31.500309,74.351493,Fast Food Outlet,Mutton Biryani,spicy mutton rice biryani with raita,Pakistani,430,Regular,1
+Gulberg Sample Fast Food Outlet 4,Gulberg,31.500309,74.351493,Fast Food Outlet,Small Pizza,small cheese chicken pizza personal pan,Fast Food,600,Small,1
+Gulberg Sample Fast Food Outlet 4,Gulberg,31.500309,74.351493,Fast Food Outlet,Zinger Burger,crispy fried chicken burger with fries sauce,Fast Food,510,Regular,1
+Gulberg Sample Fast Food Outlet 4,Gulberg,31.500309,74.351493,Fast Food Outlet,Spring Rolls,crispy vegetable chicken spring rolls,Chinese,340,Large,2
+Gulberg Sample Fast Food Outlet 4,Gulberg,31.500309,74.351493,Fast Food Outlet,Chicken Samosa 4 Pc,crispy chicken samosa snack,Snacks,250,Large,2
+Gulberg Sample Fast Food Outlet 4,Gulberg,31.500309,74.351493,Fast Food Outlet,Fries,salted french fries ketchup,Snacks,190,Regular,1
+Gulberg Sample Fast Food Outlet 4,Gulberg,31.500309,74.351493,Fast Food Outlet,Paratha Roll,chicken paratha roll spicy sauce onion,Fast Food,210,Regular,1
+Gulberg Sample Fast Food Outlet 4,Gulberg,31.500309,74.351493,Fast Food Outlet,Chicken Corn Soup,chicken corn soup egg pepper,Chinese,240,Small,1
+Gulberg Sample Fast Food Outlet 4,Gulberg,31.500309,74.351493,Fast Food Outlet,Gol Gappay,crispy gol gappay tangy water chickpeas,Snacks,210,Regular,1
+DHA Phase 5 Sample Budget Eatery 1,DHA Phase 5,31.4709,74.410013,Budget Eatery,Chicken Chowmein,noodles chicken vegetables chowmein sauce,Chinese,350,Regular,1
+DHA Phase 5 Sample Budget Eatery 1,DHA Phase 5,31.4709,74.410013,Budget Eatery,Chicken Karahi Half,chicken karahi cooked in tomato ginger gravy,Pakistani,900,Large,2
+DHA Phase 5 Sample Budget Eatery 1,DHA Phase 5,31.4709,74.410013,Budget Eatery,Cheesecake Slice,baked cheesecake slice sweet dessert,Desserts,430,Regular,1
+DHA Phase 5 Sample Budget Eatery 1,DHA Phase 5,31.4709,74.410013,Budget Eatery,Cold Coffee,iced cold coffee milk cream,Drinks,340,Regular,1
+DHA Phase 5 Sample Budget Eatery 1,DHA Phase 5,31.4709,74.410013,Budget Eatery,Fries,salted french fries ketchup,Snacks,160,Regular,1
+DHA Phase 5 Sample Budget Eatery 1,DHA Phase 5,31.4709,74.410013,Budget Eatery,Dahi Bhallay,yogurt dahi bhallay chutney chaat masala,Snacks,180,Regular,1
+DHA Phase 5 Sample Budget Eatery 1,DHA Phase 5,31.4709,74.410013,Budget Eatery,Mint Margarita,mint lemon soda refreshing drink,Drinks,140,Regular,1
+DHA Phase 5 Sample Budget Eatery 1,DHA Phase 5,31.4709,74.410013,Budget Eatery,Zinger Burger,crispy fried chicken burger with fries sauce,Fast Food,350,Regular,1
+DHA Phase 5 Sample Budget Eatery 1,DHA Phase 5,31.4709,74.410013,Budget Eatery,Brownie with Ice Cream,chocolate brownie vanilla ice cream dessert,Desserts,410,Regular,1
+DHA Phase 5 Sample Budget Eatery 1,DHA Phase 5,31.4709,74.410013,Budget Eatery,Family Drink 1.5L,large soft drink bottle for family,Drinks,190,Family,4
+DHA Phase 5 Sample Budget Eatery 1,DHA Phase 5,31.4709,74.410013,Budget Eatery,Mutton Biryani,spicy mutton rice biryani with raita,Pakistani,350,Regular,1
+DHA Phase 5 Sample Budget Eatery 1,DHA Phase 5,31.4709,74.410013,Budget Eatery,Beef Smash Burger,beef burger cheese lettuce burger sauce,Fast Food,530,Regular,1
+DHA Phase 5 Sample Budget Eatery 1,DHA Phase 5,31.4709,74.410013,Budget Eatery,Chicken Karahi Full,full chicken karahi for family sharing,Pakistani,1590,Family,4
+DHA Phase 5 Sample Budget Eatery 1,DHA Phase 5,31.4709,74.410013,Budget Eatery,Chicken Wings 6 Pc,fried chicken wings spicy sauce,Fast Food,420,Large,2
+DHA Phase 5 Sample Cafe 2,DHA Phase 5,31.463375,74.400141,Cafe,Brownie with Ice Cream,chocolate brownie vanilla ice cream dessert,Desserts,590,Regular,1
+DHA Phase 5 Sample Cafe 2,DHA Phase 5,31.463375,74.400141,Cafe,Chicken Wings 6 Pc,fried chicken wings spicy sauce,Fast Food,640,Large,2
+DHA Phase 5 Sample Cafe 2,DHA Phase 5,31.463375,74.400141,Cafe,Pakora Plate,fried vegetable pakora mint chutney,Snacks,280,Large,2
+DHA Phase 5 Sample Cafe 2,DHA Phase 5,31.463375,74.400141,Cafe,Chicken Chowmein,noodles chicken vegetables chowmein sauce,Chinese,510,Regular,1
+DHA Phase 5 Sample Cafe 2,DHA Phase 5,31.463375,74.400141,Cafe,Chicken Karahi Full,full chicken karahi for family sharing,Pakistani,1890,Family,4
+DHA Phase 5 Sample Cafe 2,DHA Phase 5,31.463375,74.400141,Cafe,Chicken Biryani,spicy rice chicken biryani with raita,Pakistani,360,Regular,1
+DHA Phase 5 Sample Cafe 2,DHA Phase 5,31.463375,74.400141,Cafe,Family Ice Cream Tub,ice cream tub for family sharing dessert,Desserts,1110,Family,4
+DHA Phase 5 Sample Cafe 2,DHA Phase 5,31.463375,74.400141,Cafe,Mango Shake,mango milk shake sweet creamy,Drinks,360,Regular,1
+DHA Phase 5 Sample Cafe 2,DHA Phase 5,31.463375,74.400141,Cafe,Haleem,slow cooked wheat lentil and meat haleem,Pakistani,330,Regular,1
+DHA Phase 5 Sample Cafe 2,DHA Phase 5,31.463375,74.400141,Cafe,Gulab Jamun 4 Pc,warm gulab jamun sweet dessert,Desserts,270,Regular,1
+DHA Phase 5 Sample Cafe 2,DHA Phase 5,31.463375,74.400141,Cafe,Paratha Roll,chicken paratha roll spicy sauce onion,Fast Food,230,Regular,1
+DHA Phase 5 Sample Cafe 2,DHA Phase 5,31.463375,74.400141,Cafe,Dahi Bhallay,yogurt dahi bhallay chutney chaat masala,Snacks,250,Regular,1
+DHA Phase 5 Sample Cafe 2,DHA Phase 5,31.463375,74.400141,Cafe,Medium Pizza,medium chicken cheese pizza sharing,Fast Food,1230,Large,2
+DHA Phase 5 Sample Cafe 2,DHA Phase 5,31.463375,74.400141,Cafe,Cold Drink 345ml,chilled soft drink can soda,Drinks,120,Small,1
+DHA Phase 5 Sample Restaurant 3,DHA Phase 5,31.479534,74.400223,Restaurant,Nihari,beef nihari gravy with naan,Pakistani,530,Regular,1
+DHA Phase 5 Sample Restaurant 3,DHA Phase 5,31.479534,74.400223,Restaurant,Haleem,slow cooked wheat lentil and meat haleem,Pakistani,240,Regular,1
+DHA Phase 5 Sample Restaurant 3,DHA Phase 5,31.479534,74.400223,Restaurant,Fresh Lime Soda,fresh lime soda sweet salty drink,Drinks,170,Regular,1
+DHA Phase 5 Sample Restaurant 3,DHA Phase 5,31.479534,74.400223,Restaurant,Family BBQ Platter,mixed barbecue kebab tikka platter for sharing,Pakistani,2560,Family,4
+DHA Phase 5 Sample Restaurant 3,DHA Phase 5,31.479534,74.400223,Restaurant,Large Pizza,large family chicken cheese pizza,Fast Food,1720,Family,4
+DHA Phase 5 Sample Restaurant 3,DHA Phase 5,31.479534,74.400223,Restaurant,Family Burger Deal,four burgers fries drinks family deal,Fast Food,1960,Family,4
+DHA Phase 5 Sample Restaurant 3,DHA Phase 5,31.479534,74.400223,Restaurant,Paratha Roll,chicken paratha roll spicy sauce onion,Fast Food,220,Regular,1
+DHA Phase 5 Sample Restaurant 3,DHA Phase 5,31.479534,74.400223,Restaurant,Chicken Fried Rice,fried rice chicken egg vegetables,Chinese,500,Regular,1
+DHA Phase 5 Sample Restaurant 3,DHA Phase 5,31.479534,74.400223,Restaurant,Cold Coffee,iced cold coffee milk cream,Drinks,350,Regular,1
+DHA Phase 5 Sample Restaurant 3,DHA Phase 5,31.479534,74.400223,Restaurant,Medium Pizza,medium chicken cheese pizza sharing,Fast Food,1170,Large,2
+DHA Phase 5 Sample Restaurant 3,DHA Phase 5,31.479534,74.400223,Restaurant,Dahi Bhallay,yogurt dahi bhallay chutney chaat masala,Snacks,230,Regular,1
+DHA Phase 5 Sample Restaurant 3,DHA Phase 5,31.479534,74.400223,Restaurant,Chicken Samosa 4 Pc,crispy chicken samosa snack,Snacks,260,Large,2
+DHA Phase 5 Sample Restaurant 3,DHA Phase 5,31.479534,74.400223,Restaurant,Cold Drink 345ml,chilled soft drink can soda,Drinks,100,Small,1
+DHA Phase 5 Sample Restaurant 3,DHA Phase 5,31.479534,74.400223,Restaurant,Gol Gappay,crispy gol gappay tangy water chickpeas,Snacks,210,Regular,1
+DHA Phase 5 Sample Fast Food Outlet 4,DHA Phase 5,31.473584,74.400577,Fast Food Outlet,Daal Chawal,lentil daal with boiled rice and salad,Pakistani,170,Regular,1
+DHA Phase 5 Sample Fast Food Outlet 4,DHA Phase 5,31.473584,74.400577,Fast Food Outlet,Hakka Noodles,hakka noodles chicken cabbage carrot sauce,Chinese,440,Regular,1
+DHA Phase 5 Sample Fast Food Outlet 4,DHA Phase 5,31.473584,74.400577,Fast Food Outlet,Cold Coffee,iced cold coffee milk cream,Drinks,380,Regular,1
+DHA Phase 5 Sample Fast Food Outlet 4,DHA Phase 5,31.473584,74.400577,Fast Food Outlet,Fresh Lime Soda,fresh lime soda sweet salty drink,Drinks,170,Regular,1
+DHA Phase 5 Sample Fast Food Outlet 4,DHA Phase 5,31.473584,74.400577,Fast Food Outlet,Family BBQ Platter,mixed barbecue kebab tikka platter for sharing,Pakistani,2200,Family,4
+DHA Phase 5 Sample Fast Food Outlet 4,DHA Phase 5,31.473584,74.400577,Fast Food Outlet,Samosa Chaat,samosa chaat yogurt chutney chickpeas,Snacks,210,Regular,1
+DHA Phase 5 Sample Fast Food Outlet 4,DHA Phase 5,31.473584,74.400577,Fast Food Outlet,Aloo Paratha,potato stuffed paratha with yogurt,Pakistani,140,Regular,1
+DHA Phase 5 Sample Fast Food Outlet 4,DHA Phase 5,31.473584,74.400577,Fast Food Outlet,Family Ice Cream Tub,ice cream tub for family sharing dessert,Desserts,1020,Family,4
+DHA Phase 5 Sample Fast Food Outlet 4,DHA Phase 5,31.473584,74.400577,Fast Food Outlet,Chicken Wings 6 Pc,fried chicken wings spicy sauce,Fast Food,560,Large,2
+DHA Phase 5 Sample Fast Food Outlet 4,DHA Phase 5,31.473584,74.400577,Fast Food Outlet,Cheesecake Slice,baked cheesecake slice sweet dessert,Desserts,570,Regular,1
+DHA Phase 5 Sample Fast Food Outlet 4,DHA Phase 5,31.473584,74.400577,Fast Food Outlet,Mango Shake,mango milk shake sweet creamy,Drinks,330,Regular,1
+DHA Phase 5 Sample Fast Food Outlet 4,DHA Phase 5,31.473584,74.400577,Fast Food Outlet,Chicken Manchurian,chicken manchurian sweet spicy sauce rice,Chinese,620,Regular,1
+DHA Phase 5 Sample Fast Food Outlet 4,DHA Phase 5,31.473584,74.400577,Fast Food Outlet,Paratha Roll,chicken paratha roll spicy sauce onion,Fast Food,200,Regular,1
+DHA Phase 5 Sample Fast Food Outlet 4,DHA Phase 5,31.473584,74.400577,Fast Food Outlet,Chicken Fried Rice,fried rice chicken egg vegetables,Chinese,460,Regular,1
+Model Town Sample Budget Eatery 1,Model Town,31.477972,74.33634,Budget Eatery,Cheesecake Slice,baked cheesecake slice sweet dessert,Desserts,470,Regular,1
+Model Town Sample Budget Eatery 1,Model Town,31.477972,74.33634,Budget Eatery,Small Pizza,small cheese chicken pizza personal pan,Fast Food,490,Small,1
+Model Town Sample Budget Eatery 1,Model Town,31.477972,74.33634,Budget Eatery,Large Pizza,large family chicken cheese pizza,Fast Food,1390,Family,4
+Model Town Sample Budget Eatery 1,Model Town,31.477972,74.33634,Budget Eatery,Zinger Burger,crispy fried chicken burger with fries sauce,Fast Food,360,Regular,1
+Model Town Sample Budget Eatery 1,Model Town,31.477972,74.33634,Budget Eatery,Haleem,slow cooked wheat lentil and meat haleem,Pakistani,210,Regular,1
+Model Town Sample Budget Eatery 1,Model Town,31.477972,74.33634,Budget Eatery,Family Chinese Platter,fried rice chowmein manchurian family platter,Chinese,1900,Family,4
+Model Town Sample Budget Eatery 1,Model Town,31.477972,74.33634,Budget Eatery,Daal Chawal,lentil daal with boiled rice and salad,Pakistani,170,Regular,1
+Model Town Sample Budget Eatery 1,Model Town,31.477972,74.33634,Budget Eatery,Fries,salted french fries ketchup,Snacks,150,Regular,1
+Model Town Sample Budget Eatery 1,Model Town,31.477972,74.33634,Budget Eatery,Loaded Fries,fries cheese chicken sauce jalapeno loaded,Fast Food,360,Large,2
+Model Town Sample Budget Eatery 1,Model Town,31.477972,74.33634,Budget Eatery,Chicken Shawarma,chicken shawarma wrap garlic sauce fries,Fast Food,210,Regular,1
+Model Town Sample Budget Eatery 1,Model Town,31.477972,74.33634,Budget Eatery,Pakora Plate,fried vegetable pakora mint chutney,Snacks,210,Large,2
+Model Town Sample Budget Eatery 1,Model Town,31.477972,74.33634,Budget Eatery,Chicken Manchurian,chicken manchurian sweet spicy sauce rice,Chinese,480,Regular,1
+Model Town Sample Budget Eatery 1,Model Town,31.477972,74.33634,Budget Eatery,Chicken Wings 6 Pc,fried chicken wings spicy sauce,Fast Food,480,Large,2
+Model Town Sample Budget Eatery 1,Model Town,31.477972,74.33634,Budget Eatery,Spring Rolls,crispy vegetable chicken spring rolls,Chinese,240,Large,2
+Model Town Sample Cafe 2,Model Town,31.49329,74.318286,Cafe,Medium Pizza,medium chicken cheese pizza sharing,Fast Food,1360,Large,2
+Model Town Sample Cafe 2,Model Town,31.49329,74.318286,Cafe,Daal Chawal,lentil daal with boiled rice and salad,Pakistani,190,Regular,1
+Model Town Sample Cafe 2,Model Town,31.49329,74.318286,Cafe,Haleem,slow cooked wheat lentil and meat haleem,Pakistani,330,Regular,1
+Model Town Sample Cafe 2,Model Town,31.49329,74.318286,Cafe,Family Drink 1.5L,large soft drink bottle for family,Drinks,260,Family,4
+Model Town Sample Cafe 2,Model Town,31.49329,74.318286,Cafe,Samosa Chaat,samosa chaat yogurt chutney chickpeas,Snacks,250,Regular,1
+Model Town Sample Cafe 2,Model Town,31.49329,74.318286,Cafe,Chicken Manchurian,chicken manchurian sweet spicy sauce rice,Chinese,690,Regular,1
+Model Town Sample Cafe 2,Model Town,31.49329,74.318286,Cafe,Chicken Chowmein,noodles chicken vegetables chowmein sauce,Chinese,550,Regular,1
+Model Town Sample Cafe 2,Model Town,31.49329,74.318286,Cafe,Gulab Jamun 4 Pc,warm gulab jamun sweet dessert,Desserts,250,Regular,1
+Model Town Sample Cafe 2,Model Town,31.49329,74.318286,Cafe,Dahi Bhallay,yogurt dahi bhallay chutney chaat masala,Snacks,210,Regular,1
+Model Town Sample Cafe 2,Model Town,31.49329,74.318286,Cafe,Nihari,beef nihari gravy with naan,Pakistani,550,Regular,1
+Model Town Sample Cafe 2,Model Town,31.49329,74.318286,Cafe,Family Chinese Platter,fried rice chowmein manchurian family platter,Chinese,2260,Family,4
+Model Town Sample Cafe 2,Model Town,31.49329,74.318286,Cafe,Chicken Shawarma,chicken shawarma wrap garlic sauce fries,Fast Food,280,Regular,1
+Model Town Sample Cafe 2,Model Town,31.49329,74.318286,Cafe,Family Ice Cream Tub,ice cream tub for family sharing dessert,Desserts,1150,Family,4
+Model Town Sample Cafe 2,Model Town,31.49329,74.318286,Cafe,Chicken Pulao,mild rice chicken pulao with salad,Pakistani,320,Regular,1
+Model Town Sample Restaurant 3,Model Town,31.477208,74.321423,Restaurant,Spring Rolls,crispy vegetable chicken spring rolls,Chinese,310,Large,2
+Model Town Sample Restaurant 3,Model Town,31.477208,74.321423,Restaurant,Chicken Chowmein,noodles chicken vegetables chowmein sauce,Chinese,480,Regular,1
+Model Town Sample Restaurant 3,Model Town,31.477208,74.321423,Restaurant,Chicken Corn Soup,chicken corn soup egg pepper,Chinese,270,Small,1
+Model Town Sample Restaurant 3,Model Town,31.477208,74.321423,Restaurant,Family Burger Deal,four burgers fries drinks family deal,Fast Food,2120,Family,4
+Model Town Sample Restaurant 3,Model Town,31.477208,74.321423,Restaurant,Fresh Lime Soda,fresh lime soda sweet salty drink,Drinks,160,Regular,1
+Model Town Sample Restaurant 3,Model Town,31.477208,74.321423,Restaurant,Aloo Paratha,potato stuffed paratha with yogurt,Pakistani,160,Regular,1
+Model Town Sample Restaurant 3,Model Town,31.477208,74.321423,Restaurant,Chicken Shawarma,chicken shawarma wrap garlic sauce fries,Fast Food,250,Regular,1
+Model Town Sample Restaurant 3,Model Town,31.477208,74.321423,Restaurant,Family Ice Cream Tub,ice cream tub for family sharing dessert,Desserts,960,Family,4
+Model Town Sample Restaurant 3,Model Town,31.477208,74.321423,Restaurant,Family Chinese Platter,fried rice chowmein manchurian family platter,Chinese,2360,Family,4
+Model Town Sample Restaurant 3,Model Town,31.477208,74.321423,Restaurant,Beef Smash Burger,beef burger cheese lettuce burger sauce,Fast Food,750,Regular,1
+Model Town Sample Restaurant 3,Model Town,31.477208,74.321423,Restaurant,Chicken Wings 6 Pc,fried chicken wings spicy sauce,Fast Food,490,Large,2
+Model Town Sample Restaurant 3,Model Town,31.477208,74.321423,Restaurant,Brownie with Ice Cream,chocolate brownie vanilla ice cream dessert,Desserts,440,Regular,1
+Model Town Sample Restaurant 3,Model Town,31.477208,74.321423,Restaurant,Chicken Biryani,spicy rice chicken biryani with raita,Pakistani,300,Regular,1
+Model Town Sample Restaurant 3,Model Town,31.477208,74.321423,Restaurant,Family BBQ Platter,mixed barbecue kebab tikka platter for sharing,Pakistani,2440,Family,4
+Model Town Sample Fast Food Outlet 4,Model Town,31.478045,74.333642,Fast Food Outlet,Small Pizza,small cheese chicken pizza personal pan,Fast Food,640,Small,1
+Model Town Sample Fast Food Outlet 4,Model Town,31.478045,74.333642,Fast Food Outlet,Chicken Wings 6 Pc,fried chicken wings spicy sauce,Fast Food,510,Large,2
+Model Town Sample Fast Food Outlet 4,Model Town,31.478045,74.333642,Fast Food Outlet,Loaded Fries,fries cheese chicken sauce jalapeno loaded,Fast Food,380,Large,2
+Model Town Sample Fast Food Outlet 4,Model Town,31.478045,74.333642,Fast Food Outlet,Chicken Shawarma,chicken shawarma wrap garlic sauce fries,Fast Food,270,Regular,1
+Model Town Sample Fast Food Outlet 4,Model Town,31.478045,74.333642,Fast Food Outlet,Family BBQ Platter,mixed barbecue kebab tikka platter for sharing,Pakistani,1980,Family,4
+Model Town Sample Fast Food Outlet 4,Model Town,31.478045,74.333642,Fast Food Outlet,Chicken Pulao,mild rice chicken pulao with salad,Pakistani,280,Regular,1
+Model Town Sample Fast Food Outlet 4,Model Town,31.478045,74.333642,Fast Food Outlet,Daal Chawal,lentil daal with boiled rice and salad,Pakistani,200,Regular,1
+Model Town Sample Fast Food Outlet 4,Model Town,31.478045,74.333642,Fast Food Outlet,Family Ice Cream Tub,ice cream tub for family sharing dessert,Desserts,830,Family,4
+Model Town Sample Fast Food Outlet 4,Model Town,31.478045,74.333642,Fast Food Outlet,Fries,salted french fries ketchup,Snacks,180,Regular,1
+Model Town Sample Fast Food Outlet 4,Model Town,31.478045,74.333642,Fast Food Outlet,Chicken Karahi Full,full chicken karahi for family sharing,Pakistani,1650,Family,4
+Model Town Sample Fast Food Outlet 4,Model Town,31.478045,74.333642,Fast Food Outlet,Pakora Plate,fried vegetable pakora mint chutney,Snacks,250,Large,2
+Model Town Sample Fast Food Outlet 4,Model Town,31.478045,74.333642,Fast Food Outlet,Spring Rolls,crispy vegetable chicken spring rolls,Chinese,310,Large,2
+Model Town Sample Fast Food Outlet 4,Model Town,31.478045,74.333642,Fast Food Outlet,Kulfa,traditional kulfa ice cream nuts,Desserts,230,Regular,1
+Model Town Sample Fast Food Outlet 4,Model Town,31.478045,74.333642,Fast Food Outlet,Chicken Manchurian,chicken manchurian sweet spicy sauce rice,Chinese,530,Regular,1
+Wapda Town Sample Budget Eatery 1,Wapda Town,31.44036,74.257955,Budget Eatery,Pakora Plate,fried vegetable pakora mint chutney,Snacks,200,Large,2
+Wapda Town Sample Budget Eatery 1,Wapda Town,31.44036,74.257955,Budget Eatery,Cheesecake Slice,baked cheesecake slice sweet dessert,Desserts,470,Regular,1
+Wapda Town Sample Budget Eatery 1,Wapda Town,31.44036,74.257955,Budget Eatery,Mint Margarita,mint lemon soda refreshing drink,Drinks,150,Regular,1
+Wapda Town Sample Budget Eatery 1,Wapda Town,31.44036,74.257955,Budget Eatery,Fresh Lime Soda,fresh lime soda sweet salty drink,Drinks,140,Regular,1
+Wapda Town Sample Budget Eatery 1,Wapda Town,31.44036,74.257955,Budget Eatery,Family Drink 1.5L,large soft drink bottle for family,Drinks,190,Family,4
+Wapda Town Sample Budget Eatery 1,Wapda Town,31.44036,74.257955,Budget Eatery,Chicken Chowmein,noodles chicken vegetables chowmein sauce,Chinese,370,Regular,1
+Wapda Town Sample Budget Eatery 1,Wapda Town,31.44036,74.257955,Budget Eatery,Gol Gappay,crispy gol gappay tangy water chickpeas,Snacks,150,Regular,1
+Wapda Town Sample Budget Eatery 1,Wapda Town,31.44036,74.257955,Budget Eatery,Dahi Bhallay,yogurt dahi bhallay chutney chaat masala,Snacks,180,Regular,1
+Wapda Town Sample Budget Eatery 1,Wapda Town,31.44036,74.257955,Budget Eatery,Samosa Chaat,samosa chaat yogurt chutney chickpeas,Snacks,160,Regular,1
+Wapda Town Sample Budget Eatery 1,Wapda Town,31.44036,74.257955,Budget Eatery,Cold Coffee,iced cold coffee milk cream,Drinks,290,Regular,1
+Wapda Town Sample Budget Eatery 1,Wapda Town,31.44036,74.257955,Budget Eatery,Zinger Burger,crispy fried chicken burger with fries sauce,Fast Food,430,Regular,1
+Wapda Town Sample Budget Eatery 1,Wapda Town,31.44036,74.257955,Budget Eatery,Fries,salted french fries ketchup,Snacks,140,Regular,1
+Wapda Town Sample Budget Eatery 1,Wapda Town,31.44036,74.257955,Budget Eatery,Cold Drink 345ml,chilled soft drink can soda,Drinks,80,Small,1
+Wapda Town Sample Budget Eatery 1,Wapda Town,31.44036,74.257955,Budget Eatery,Aloo Paratha,potato stuffed paratha with yogurt,Pakistani,130,Regular,1
+Wapda Town Sample Cafe 2,Wapda Town,31.423667,74.252135,Cafe,Spring Rolls,crispy vegetable chicken spring rolls,Chinese,390,Large,2
+Wapda Town Sample Cafe 2,Wapda Town,31.423667,74.252135,Cafe,Family Ice Cream Tub,ice cream tub for family sharing dessert,Desserts,1010,Family,4
+Wapda Town Sample Cafe 2,Wapda Town,31.423667,74.252135,Cafe,Chicken Fried Rice,fried rice chicken egg vegetables,Chinese,480,Regular,1
+Wapda Town Sample Cafe 2,Wapda Town,31.423667,74.252135,Cafe,Cold Drink 345ml,chilled soft drink can soda,Drinks,130,Small,1
+Wapda Town Sample Cafe 2,Wapda Town,31.423667,74.252135,Cafe,Pakora Plate,fried vegetable pakora mint chutney,Snacks,280,Large,2
+Wapda Town Sample Cafe 2,Wapda Town,31.423667,74.252135,Cafe,Cheesecake Slice,baked cheesecake slice sweet dessert,Desserts,590,Regular,1
+Wapda Town Sample Cafe 2,Wapda Town,31.423667,74.252135,Cafe,Chicken Karahi Half,chicken karahi cooked in tomato ginger gravy,Pakistani,1180,Large,2
+Wapda Town Sample Cafe 2,Wapda Town,31.423667,74.252135,Cafe,Paratha Roll,chicken paratha roll spicy sauce onion,Fast Food,280,Regular,1
+Wapda Town Sample Cafe 2,Wapda Town,31.423667,74.252135,Cafe,Family Drink 1.5L,large soft drink bottle for family,Drinks,280,Family,4
+Wapda Town Sample Cafe 2,Wapda Town,31.423667,74.252135,Cafe,Family Chinese Platter,fried rice chowmein manchurian family platter,Chinese,2350,Family,4
+Wapda Town Sample Cafe 2,Wapda Town,31.423667,74.252135,Cafe,Chicken Pulao,mild rice chicken pulao with salad,Pakistani,290,Regular,1
+Wapda Town Sample Cafe 2,Wapda Town,31.423667,74.252135,Cafe,Kulfa,traditional kulfa ice cream nuts,Desserts,290,Regular,1
+Wapda Town Sample Cafe 2,Wapda Town,31.423667,74.252135,Cafe,Fries,salted french fries ketchup,Snacks,210,Regular,1
+Wapda Town Sample Cafe 2,Wapda Town,31.423667,74.252135,Cafe,Chicken Biryani,spicy rice chicken biryani with raita,Pakistani,340,Regular,1
+Wapda Town Sample Restaurant 3,Wapda Town,31.439155,74.26438,Restaurant,Pakora Plate,fried vegetable pakora mint chutney,Snacks,210,Large,2
+Wapda Town Sample Restaurant 3,Wapda Town,31.439155,74.26438,Restaurant,Aloo Paratha,potato stuffed paratha with yogurt,Pakistani,160,Regular,1
+Wapda Town Sample Restaurant 3,Wapda Town,31.439155,74.26438,Restaurant,Gulab Jamun 4 Pc,warm gulab jamun sweet dessert,Desserts,220,Regular,1
+Wapda Town Sample Restaurant 3,Wapda Town,31.439155,74.26438,Restaurant,Cold Drink 345ml,chilled soft drink can soda,Drinks,100,Small,1
+Wapda Town Sample Restaurant 3,Wapda Town,31.439155,74.26438,Restaurant,Chicken Pulao,mild rice chicken pulao with salad,Pakistani,300,Regular,1
+Wapda Town Sample Restaurant 3,Wapda Town,31.439155,74.26438,Restaurant,Chicken Corn Soup,chicken corn soup egg pepper,Chinese,260,Small,1
+Wapda Town Sample Restaurant 3,Wapda Town,31.439155,74.26438,Restaurant,Cold Coffee,iced cold coffee milk cream,Drinks,400,Regular,1
+Wapda Town Sample Restaurant 3,Wapda Town,31.439155,74.26438,Restaurant,Mango Shake,mango milk shake sweet creamy,Drinks,350,Regular,1
+Wapda Town Sample Restaurant 3,Wapda Town,31.439155,74.26438,Restaurant,Brownie with Ice Cream,chocolate brownie vanilla ice cream dessert,Desserts,460,Regular,1
+Wapda Town Sample Restaurant 3,Wapda Town,31.439155,74.26438,Restaurant,Mutton Biryani,spicy mutton rice biryani with raita,Pakistani,410,Regular,1
+Wapda Town Sample Restaurant 3,Wapda Town,31.439155,74.26438,Restaurant,Samosa Chaat,samosa chaat yogurt chutney chickpeas,Snacks,190,Regular,1
+Wapda Town Sample Restaurant 3,Wapda Town,31.439155,74.26438,Restaurant,Cheesecake Slice,baked cheesecake slice sweet dessert,Desserts,540,Regular,1
+Wapda Town Sample Restaurant 3,Wapda Town,31.439155,74.26438,Restaurant,Family Ice Cream Tub,ice cream tub for family sharing dessert,Desserts,1090,Family,4
+Wapda Town Sample Restaurant 3,Wapda Town,31.439155,74.26438,Restaurant,Kulfa,traditional kulfa ice cream nuts,Desserts,260,Regular,1
+Wapda Town Sample Fast Food Outlet 4,Wapda Town,31.435603,74.26575,Fast Food Outlet,Brownie with Ice Cream,chocolate brownie vanilla ice cream dessert,Desserts,430,Regular,1
+Wapda Town Sample Fast Food Outlet 4,Wapda Town,31.435603,74.26575,Fast Food Outlet,Daal Chawal,lentil daal with boiled rice and salad,Pakistani,180,Regular,1
+Wapda Town Sample Fast Food Outlet 4,Wapda Town,31.435603,74.26575,Fast Food Outlet,Chicken Pulao,mild rice chicken pulao with salad,Pakistani,270,Regular,1
+Wapda Town Sample Fast Food Outlet 4,Wapda Town,31.435603,74.26575,Fast Food Outlet,Small Pizza,small cheese chicken pizza personal pan,Fast Food,680,Small,1
+Wapda Town Sample Fast Food Outlet 4,Wapda Town,31.435603,74.26575,Fast Food Outlet,Chicken Shawarma,chicken shawarma wrap garlic sauce fries,Fast Food,270,Regular,1
+Wapda Town Sample Fast Food Outlet 4,Wapda Town,31.435603,74.26575,Fast Food Outlet,Family Ice Cream Tub,ice cream tub for family sharing dessert,Desserts,990,Family,4
+Wapda Town Sample Fast Food Outlet 4,Wapda Town,31.435603,74.26575,Fast Food Outlet,Family BBQ Platter,mixed barbecue kebab tikka platter for sharing,Pakistani,2070,Family,4
+Wapda Town Sample Fast Food Outlet 4,Wapda Town,31.435603,74.26575,Fast Food Outlet,Kulfa,traditional kulfa ice cream nuts,Desserts,240,Regular,1
+Wapda Town Sample Fast Food Outlet 4,Wapda Town,31.435603,74.26575,Fast Food Outlet,Aloo Paratha,potato stuffed paratha with yogurt,Pakistani,160,Regular,1
+Wapda Town Sample Fast Food Outlet 4,Wapda Town,31.435603,74.26575,Fast Food Outlet,Fries,salted french fries ketchup,Snacks,200,Regular,1
+Wapda Town Sample Fast Food Outlet 4,Wapda Town,31.435603,74.26575,Fast Food Outlet,Nihari,beef nihari gravy with naan,Pakistani,470,Regular,1
+Wapda Town Sample Fast Food Outlet 4,Wapda Town,31.435603,74.26575,Fast Food Outlet,Paratha Roll,chicken paratha roll spicy sauce onion,Fast Food,250,Regular,1
+Wapda Town Sample Fast Food Outlet 4,Wapda Town,31.435603,74.26575,Fast Food Outlet,Pakora Plate,fried vegetable pakora mint chutney,Snacks,220,Large,2
+Wapda Town Sample Fast Food Outlet 4,Wapda Town,31.435603,74.26575,Fast Food Outlet,Chicken Manchurian,chicken manchurian sweet spicy sauce rice,Chinese,620,Regular,1
+Iqbal Town Sample Budget Eatery 1,Iqbal Town,31.50276,74.28121,Budget Eatery,Kulfa,traditional kulfa ice cream nuts,Desserts,230,Regular,1
+Iqbal Town Sample Budget Eatery 1,Iqbal Town,31.50276,74.28121,Budget Eatery,Small Pizza,small cheese chicken pizza personal pan,Fast Food,460,Small,1
+Iqbal Town Sample Budget Eatery 1,Iqbal Town,31.50276,74.28121,Budget Eatery,Haleem,slow cooked wheat lentil and meat haleem,Pakistani,210,Regular,1
+Iqbal Town Sample Budget Eatery 1,Iqbal Town,31.50276,74.28121,Budget Eatery,Chicken Wings 6 Pc,fried chicken wings spicy sauce,Fast Food,430,Large,2
+Iqbal Town Sample Budget Eatery 1,Iqbal Town,31.50276,74.28121,Budget Eatery,Family Drink 1.5L,large soft drink bottle for family,Drinks,190,Family,4
+Iqbal Town Sample Budget Eatery 1,Iqbal Town,31.50276,74.28121,Budget Eatery,Nihari,beef nihari gravy with naan,Pakistani,380,Regular,1
+Iqbal Town Sample Budget Eatery 1,Iqbal Town,31.50276,74.28121,Budget Eatery,Mango Shake,mango milk shake sweet creamy,Drinks,290,Regular,1
+Iqbal Town Sample Budget Eatery 1,Iqbal Town,31.50276,74.28121,Budget Eatery,Daal Chawal,lentil daal with boiled rice and salad,Pakistani,160,Regular,1
+Iqbal Town Sample Budget Eatery 1,Iqbal Town,31.50276,74.28121,Budget Eatery,Chicken Manchurian,chicken manchurian sweet spicy sauce rice,Chinese,440,Regular,1
+Iqbal Town Sample Budget Eatery 1,Iqbal Town,31.50276,74.28121,Budget Eatery,Cold Drink 345ml,chilled soft drink can soda,Drinks,80,Small,1
+Iqbal Town Sample Budget Eatery 1,Iqbal Town,31.50276,74.28121,Budget Eatery,Samosa Chaat,samosa chaat yogurt chutney chickpeas,Snacks,180,Regular,1
+Iqbal Town Sample Budget Eatery 1,Iqbal Town,31.50276,74.28121,Budget Eatery,Hakka Noodles,hakka noodles chicken cabbage carrot sauce,Chinese,430,Regular,1
+Iqbal Town Sample Budget Eatery 1,Iqbal Town,31.50276,74.28121,Budget Eatery,Chicken Karahi Full,full chicken karahi for family sharing,Pakistani,1570,Family,4
+Iqbal Town Sample Budget Eatery 1,Iqbal Town,31.50276,74.28121,Budget Eatery,Medium Pizza,medium chicken cheese pizza sharing,Fast Food,1060,Large,2
+Iqbal Town Sample Cafe 2,Iqbal Town,31.516591,74.278157,Cafe,Cold Coffee,iced cold coffee milk cream,Drinks,390,Regular,1
+Iqbal Town Sample Cafe 2,Iqbal Town,31.516591,74.278157,Cafe,Large Pizza,large family chicken cheese pizza,Fast Food,2120,Family,4
+Iqbal Town Sample Cafe 2,Iqbal Town,31.516591,74.278157,Cafe,Chicken Chowmein,noodles chicken vegetables chowmein sauce,Chinese,510,Regular,1
+Iqbal Town Sample Cafe 2,Iqbal Town,31.516591,74.278157,Cafe,Small Pizza,small cheese chicken pizza personal pan,Fast Food,670,Small,1
+Iqbal Town Sample Cafe 2,Iqbal Town,31.516591,74.278157,Cafe,Mutton Biryani,spicy mutton rice biryani with raita,Pakistani,470,Regular,1
+Iqbal Town Sample Cafe 2,Iqbal Town,31.516591,74.278157,Cafe,Cheesecake Slice,baked cheesecake slice sweet dessert,Desserts,600,Regular,1
+Iqbal Town Sample Cafe 2,Iqbal Town,31.516591,74.278157,Cafe,Gol Gappay,crispy gol gappay tangy water chickpeas,Snacks,230,Regular,1
+Iqbal Town Sample Cafe 2,Iqbal Town,31.516591,74.278157,Cafe,Kulfa,traditional kulfa ice cream nuts,Desserts,300,Regular,1
+Iqbal Town Sample Cafe 2,Iqbal Town,31.516591,74.278157,Cafe,Pakora Plate,fried vegetable pakora mint chutney,Snacks,260,Large,2
+Iqbal Town Sample Cafe 2,Iqbal Town,31.516591,74.278157,Cafe,Family Chinese Platter,fried rice chowmein manchurian family platter,Chinese,2180,Family,4
+Iqbal Town Sample Cafe 2,Iqbal Town,31.516591,74.278157,Cafe,Chicken Fried Rice,fried rice chicken egg vegetables,Chinese,460,Regular,1
+Iqbal Town Sample Cafe 2,Iqbal Town,31.516591,74.278157,Cafe,Chicken Pulao,mild rice chicken pulao with salad,Pakistani,300,Regular,1
+Iqbal Town Sample Cafe 2,Iqbal Town,31.516591,74.278157,Cafe,Chicken Samosa 4 Pc,crispy chicken samosa snack,Snacks,290,Large,2
+Iqbal Town Sample Cafe 2,Iqbal Town,31.516591,74.278157,Cafe,Samosa Chaat,samosa chaat yogurt chutney chickpeas,Snacks,220,Regular,1
+Iqbal Town Sample Restaurant 3,Iqbal Town,31.509426,74.284084,Restaurant,Gol Gappay,crispy gol gappay tangy water chickpeas,Snacks,200,Regular,1
+Iqbal Town Sample Restaurant 3,Iqbal Town,31.509426,74.284084,Restaurant,Chicken Pulao,mild rice chicken pulao with salad,Pakistani,270,Regular,1
+Iqbal Town Sample Restaurant 3,Iqbal Town,31.509426,74.284084,Restaurant,Mutton Biryani,spicy mutton rice biryani with raita,Pakistani,450,Regular,1
+Iqbal Town Sample Restaurant 3,Iqbal Town,31.509426,74.284084,Restaurant,Family Burger Deal,four burgers fries drinks family deal,Fast Food,1950,Family,4
+Iqbal Town Sample Restaurant 3,Iqbal Town,31.509426,74.284084,Restaurant,Loaded Fries,fries cheese chicken sauce jalapeno loaded,Fast Food,400,Large,2
+Iqbal Town Sample Restaurant 3,Iqbal Town,31.509426,74.284084,Restaurant,Chicken Corn Soup,chicken corn soup egg pepper,Chinese,280,Small,1
+Iqbal Town Sample Restaurant 3,Iqbal Town,31.509426,74.284084,Restaurant,Small Pizza,small cheese chicken pizza personal pan,Fast Food,620,Small,1
+Iqbal Town Sample Restaurant 3,Iqbal Town,31.509426,74.284084,Restaurant,Chicken Wings 6 Pc,fried chicken wings spicy sauce,Fast Food,570,Large,2
+Iqbal Town Sample Restaurant 3,Iqbal Town,31.509426,74.284084,Restaurant,Hakka Noodles,hakka noodles chicken cabbage carrot sauce,Chinese,570,Regular,1
+Iqbal Town Sample Restaurant 3,Iqbal Town,31.509426,74.284084,Restaurant,Fries,salted french fries ketchup,Snacks,200,Regular,1
+Iqbal Town Sample Restaurant 3,Iqbal Town,31.509426,74.284084,Restaurant,Mint Margarita,mint lemon soda refreshing drink,Drinks,180,Regular,1
+Iqbal Town Sample Restaurant 3,Iqbal Town,31.509426,74.284084,Restaurant,Chicken Manchurian,chicken manchurian sweet spicy sauce rice,Chinese,630,Regular,1
+Iqbal Town Sample Restaurant 3,Iqbal Town,31.509426,74.284084,Restaurant,Samosa Chaat,samosa chaat yogurt chutney chickpeas,Snacks,200,Regular,1
+Iqbal Town Sample Restaurant 3,Iqbal Town,31.509426,74.284084,Restaurant,Fresh Lime Soda,fresh lime soda sweet salty drink,Drinks,160,Regular,1
+Iqbal Town Sample Fast Food Outlet 4,Iqbal Town,31.516245,74.281323,Fast Food Outlet,Haleem,slow cooked wheat lentil and meat haleem,Pakistani,240,Regular,1
+Iqbal Town Sample Fast Food Outlet 4,Iqbal Town,31.516245,74.281323,Fast Food Outlet,Chicken Shawarma,chicken shawarma wrap garlic sauce fries,Fast Food,280,Regular,1
+Iqbal Town Sample Fast Food Outlet 4,Iqbal Town,31.516245,74.281323,Fast Food Outlet,Family Burger Deal,four burgers fries drinks family deal,Fast Food,2010,Family,4
+Iqbal Town Sample Fast Food Outlet 4,Iqbal Town,31.516245,74.281323,Fast Food Outlet,Loaded Fries,fries cheese chicken sauce jalapeno loaded,Fast Food,440,Large,2
+Iqbal Town Sample Fast Food Outlet 4,Iqbal Town,31.516245,74.281323,Fast Food Outlet,Hakka Noodles,hakka noodles chicken cabbage carrot sauce,Chinese,440,Regular,1
+Iqbal Town Sample Fast Food Outlet 4,Iqbal Town,31.516245,74.281323,Fast Food Outlet,Beef Smash Burger,beef burger cheese lettuce burger sauce,Fast Food,590,Regular,1
+Iqbal Town Sample Fast Food Outlet 4,Iqbal Town,31.516245,74.281323,Fast Food Outlet,Chicken Wings 6 Pc,fried chicken wings spicy sauce,Fast Food,490,Large,2
+Iqbal Town Sample Fast Food Outlet 4,Iqbal Town,31.516245,74.281323,Fast Food Outlet,Chicken Biryani,spicy rice chicken biryani with raita,Pakistani,290,Regular,1
+Iqbal Town Sample Fast Food Outlet 4,Iqbal Town,31.516245,74.281323,Fast Food Outlet,Cold Drink 345ml,chilled soft drink can soda,Drinks,100,Small,1
+Iqbal Town Sample Fast Food Outlet 4,Iqbal Town,31.516245,74.281323,Fast Food Outlet,Aloo Paratha,potato stuffed paratha with yogurt,Pakistani,170,Regular,1
+Iqbal Town Sample Fast Food Outlet 4,Iqbal Town,31.516245,74.281323,Fast Food Outlet,Large Pizza,large family chicken cheese pizza,Fast Food,1730,Family,4
+Iqbal Town Sample Fast Food Outlet 4,Iqbal Town,31.516245,74.281323,Fast Food Outlet,Daal Chawal,lentil daal with boiled rice and salad,Pakistani,200,Regular,1
+Iqbal Town Sample Fast Food Outlet 4,Iqbal Town,31.516245,74.281323,Fast Food Outlet,Chicken Karahi Half,chicken karahi cooked in tomato ginger gravy,Pakistani,880,Large,2
+Iqbal Town Sample Fast Food Outlet 4,Iqbal Town,31.516245,74.281323,Fast Food Outlet,Mint Margarita,mint lemon soda refreshing drink,Drinks,160,Regular,1
+Cantt Sample Budget Eatery 1,Cantt,31.519802,74.381849,Budget Eatery,Family Ice Cream Tub,ice cream tub for family sharing dessert,Desserts,770,Family,4
+Cantt Sample Budget Eatery 1,Cantt,31.519802,74.381849,Budget Eatery,Chicken Karahi Half,chicken karahi cooked in tomato ginger gravy,Pakistani,900,Large,2
+Cantt Sample Budget Eatery 1,Cantt,31.519802,74.381849,Budget Eatery,Family BBQ Platter,mixed barbecue kebab tikka platter for sharing,Pakistani,2150,Family,4
+Cantt Sample Budget Eatery 1,Cantt,31.519802,74.381849,Budget Eatery,Brownie with Ice Cream,chocolate brownie vanilla ice cream dessert,Desserts,370,Regular,1
+Cantt Sample Budget Eatery 1,Cantt,31.519802,74.381849,Budget Eatery,Mango Shake,mango milk shake sweet creamy,Drinks,270,Regular,1
+Cantt Sample Budget Eatery 1,Cantt,31.519802,74.381849,Budget Eatery,Chicken Wings 6 Pc,fried chicken wings spicy sauce,Fast Food,450,Large,2
+Cantt Sample Budget Eatery 1,Cantt,31.519802,74.381849,Budget Eatery,Mutton Biryani,spicy mutton rice biryani with raita,Pakistani,390,Regular,1
+Cantt Sample Budget Eatery 1,Cantt,31.519802,74.381849,Budget Eatery,Small Pizza,small cheese chicken pizza personal pan,Fast Food,580,Small,1
+Cantt Sample Budget Eatery 1,Cantt,31.519802,74.381849,Budget Eatery,Nihari,beef nihari gravy with naan,Pakistani,360,Regular,1
+Cantt Sample Budget Eatery 1,Cantt,31.519802,74.381849,Budget Eatery,Spring Rolls,crispy vegetable chicken spring rolls,Chinese,240,Large,2
+Cantt Sample Budget Eatery 1,Cantt,31.519802,74.381849,Budget Eatery,Loaded Fries,fries cheese chicken sauce jalapeno loaded,Fast Food,360,Large,2
+Cantt Sample Budget Eatery 1,Cantt,31.519802,74.381849,Budget Eatery,Family Chinese Platter,fried rice chowmein manchurian family platter,Chinese,1600,Family,4
+Cantt Sample Budget Eatery 1,Cantt,31.519802,74.381849,Budget Eatery,Gol Gappay,crispy gol gappay tangy water chickpeas,Snacks,140,Regular,1
+Cantt Sample Budget Eatery 1,Cantt,31.519802,74.381849,Budget Eatery,Pakora Plate,fried vegetable pakora mint chutney,Snacks,170,Large,2
+Cantt Sample Cafe 2,Cantt,31.508064,74.378812,Cafe,Family Drink 1.5L,large soft drink bottle for family,Drinks,260,Family,4
+Cantt Sample Cafe 2,Cantt,31.508064,74.378812,Cafe,Fries,salted french fries ketchup,Snacks,220,Regular,1
+Cantt Sample Cafe 2,Cantt,31.508064,74.378812,Cafe,Family Burger Deal,four burgers fries drinks family deal,Fast Food,2460,Family,4
+Cantt Sample Cafe 2,Cantt,31.508064,74.378812,Cafe,Daal Chawal,lentil daal with boiled rice and salad,Pakistani,230,Regular,1
+Cantt Sample Cafe 2,Cantt,31.508064,74.378812,Cafe,Loaded Fries,fries cheese chicken sauce jalapeno loaded,Fast Food,420,Large,2
+Cantt Sample Cafe 2,Cantt,31.508064,74.378812,Cafe,Brownie with Ice Cream,chocolate brownie vanilla ice cream dessert,Desserts,490,Regular,1
+Cantt Sample Cafe 2,Cantt,31.508064,74.378812,Cafe,Family Ice Cream Tub,ice cream tub for family sharing dessert,Desserts,1010,Family,4
+Cantt Sample Cafe 2,Cantt,31.508064,74.378812,Cafe,Pakora Plate,fried vegetable pakora mint chutney,Snacks,280,Large,2
+Cantt Sample Cafe 2,Cantt,31.508064,74.378812,Cafe,Chicken Karahi Full,full chicken karahi for family sharing,Pakistani,2100,Family,4
+Cantt Sample Cafe 2,Cantt,31.508064,74.378812,Cafe,Gulab Jamun 4 Pc,warm gulab jamun sweet dessert,Desserts,250,Regular,1
+Cantt Sample Cafe 2,Cantt,31.508064,74.378812,Cafe,Medium Pizza,medium chicken cheese pizza sharing,Fast Food,1180,Large,2
+Cantt Sample Cafe 2,Cantt,31.508064,74.378812,Cafe,Chicken Shawarma,chicken shawarma wrap garlic sauce fries,Fast Food,310,Regular,1
+Cantt Sample Cafe 2,Cantt,31.508064,74.378812,Cafe,Samosa Chaat,samosa chaat yogurt chutney chickpeas,Snacks,250,Regular,1
+Cantt Sample Cafe 2,Cantt,31.508064,74.378812,Cafe,Chicken Karahi Half,chicken karahi cooked in tomato ginger gravy,Pakistani,1240,Large,2
+Cantt Sample Restaurant 3,Cantt,31.520011,74.379851,Restaurant,Mutton Biryani,spicy mutton rice biryani with raita,Pakistani,480,Regular,1
+Cantt Sample Restaurant 3,Cantt,31.520011,74.379851,Restaurant,Family Drink 1.5L,large soft drink bottle for family,Drinks,240,Family,4
+Cantt Sample Restaurant 3,Cantt,31.520011,74.379851,Restaurant,Daal Chawal,lentil daal with boiled rice and salad,Pakistani,200,Regular,1
+Cantt Sample Restaurant 3,Cantt,31.520011,74.379851,Restaurant,Samosa Chaat,samosa chaat yogurt chutney chickpeas,Snacks,240,Regular,1
+Cantt Sample Restaurant 3,Cantt,31.520011,74.379851,Restaurant,Chicken Chowmein,noodles chicken vegetables chowmein sauce,Chinese,450,Regular,1
+Cantt Sample Restaurant 3,Cantt,31.520011,74.379851,Restaurant,Cheesecake Slice,baked cheesecake slice sweet dessert,Desserts,550,Regular,1
+Cantt Sample Restaurant 3,Cantt,31.520011,74.379851,Restaurant,Medium Pizza,medium chicken cheese pizza sharing,Fast Food,1220,Large,2
+Cantt Sample Restaurant 3,Cantt,31.520011,74.379851,Restaurant,Chicken Pulao,mild rice chicken pulao with salad,Pakistani,280,Regular,1
+Cantt Sample Restaurant 3,Cantt,31.520011,74.379851,Restaurant,Family Ice Cream Tub,ice cream tub for family sharing dessert,Desserts,870,Family,4
+Cantt Sample Restaurant 3,Cantt,31.520011,74.379851,Restaurant,Loaded Fries,fries cheese chicken sauce jalapeno loaded,Fast Food,410,Large,2
+Cantt Sample Restaurant 3,Cantt,31.520011,74.379851,Restaurant,Mango Shake,mango milk shake sweet creamy,Drinks,310,Regular,1
+Cantt Sample Restaurant 3,Cantt,31.520011,74.379851,Restaurant,Large Pizza,large family chicken cheese pizza,Fast Food,2020,Family,4
+Cantt Sample Restaurant 3,Cantt,31.520011,74.379851,Restaurant,Brownie with Ice Cream,chocolate brownie vanilla ice cream dessert,Desserts,530,Regular,1
+Cantt Sample Restaurant 3,Cantt,31.520011,74.379851,Restaurant,Family Chinese Platter,fried rice chowmein manchurian family platter,Chinese,2060,Family,4
+Cantt Sample Fast Food Outlet 4,Cantt,31.524648,74.374917,Fast Food Outlet,Chicken Corn Soup,chicken corn soup egg pepper,Chinese,230,Small,1
+Cantt Sample Fast Food Outlet 4,Cantt,31.524648,74.374917,Fast Food Outlet,Fresh Lime Soda,fresh lime soda sweet salty drink,Drinks,150,Regular,1
+Cantt Sample Fast Food Outlet 4,Cantt,31.524648,74.374917,Fast Food Outlet,Daal Chawal,lentil daal with boiled rice and salad,Pakistani,190,Regular,1
+Cantt Sample Fast Food Outlet 4,Cantt,31.524648,74.374917,Fast Food Outlet,Pakora Plate,fried vegetable pakora mint chutney,Snacks,230,Large,2
+Cantt Sample Fast Food Outlet 4,Cantt,31.524648,74.374917,Fast Food Outlet,Mutton Biryani,spicy mutton rice biryani with raita,Pakistani,420,Regular,1
+Cantt Sample Fast Food Outlet 4,Cantt,31.524648,74.374917,Fast Food Outlet,Chicken Chowmein,noodles chicken vegetables chowmein sauce,Chinese,410,Regular,1
+Cantt Sample Fast Food Outlet 4,Cantt,31.524648,74.374917,Fast Food Outlet,Medium Pizza,medium chicken cheese pizza sharing,Fast Food,1060,Large,2
+Cantt Sample Fast Food Outlet 4,Cantt,31.524648,74.374917,Fast Food Outlet,Family Drink 1.5L,large soft drink bottle for family,Drinks,210,Family,4
+Cantt Sample Fast Food Outlet 4,Cantt,31.524648,74.374917,Fast Food Outlet,Nihari,beef nihari gravy with naan,Pakistani,440,Regular,1
+Cantt Sample Fast Food Outlet 4,Cantt,31.524648,74.374917,Fast Food Outlet,Family Ice Cream Tub,ice cream tub for family sharing dessert,Desserts,1010,Family,4
+Cantt Sample Fast Food Outlet 4,Cantt,31.524648,74.374917,Fast Food Outlet,Dahi Bhallay,yogurt dahi bhallay chutney chaat masala,Snacks,200,Regular,1
+Cantt Sample Fast Food Outlet 4,Cantt,31.524648,74.374917,Fast Food Outlet,Chicken Biryani,spicy rice chicken biryani with raita,Pakistani,250,Regular,1
+Cantt Sample Fast Food Outlet 4,Cantt,31.524648,74.374917,Fast Food Outlet,Kulfa,traditional kulfa ice cream nuts,Desserts,260,Regular,1
+Cantt Sample Fast Food Outlet 4,Cantt,31.524648,74.374917,Fast Food Outlet,Paratha Roll,chicken paratha roll spicy sauce onion,Fast Food,240,Regular,1
+Bahria Town Sample Budget Eatery 1,Bahria Town,31.372035,74.179458,Budget Eatery,Chicken Biryani,spicy rice chicken biryani with raita,Pakistani,260,Regular,1
+Bahria Town Sample Budget Eatery 1,Bahria Town,31.372035,74.179458,Budget Eatery,Fresh Lime Soda,fresh lime soda sweet salty drink,Drinks,150,Regular,1
+Bahria Town Sample Budget Eatery 1,Bahria Town,31.372035,74.179458,Budget Eatery,Spring Rolls,crispy vegetable chicken spring rolls,Chinese,250,Large,2
+Bahria Town Sample Budget Eatery 1,Bahria Town,31.372035,74.179458,Budget Eatery,Mutton Biryani,spicy mutton rice biryani with raita,Pakistani,370,Regular,1
+Bahria Town Sample Budget Eatery 1,Bahria Town,31.372035,74.179458,Budget Eatery,Loaded Fries,fries cheese chicken sauce jalapeno loaded,Fast Food,340,Large,2
+Bahria Town Sample Budget Eatery 1,Bahria Town,31.372035,74.179458,Budget Eatery,Nihari,beef nihari gravy with naan,Pakistani,430,Regular,1
+Bahria Town Sample Budget Eatery 1,Bahria Town,31.372035,74.179458,Budget Eatery,Pakora Plate,fried vegetable pakora mint chutney,Snacks,190,Large,2
+Bahria Town Sample Budget Eatery 1,Bahria Town,31.372035,74.179458,Budget Eatery,Family Drink 1.5L,large soft drink bottle for family,Drinks,210,Family,4
+Bahria Town Sample Budget Eatery 1,Bahria Town,31.372035,74.179458,Budget Eatery,Family BBQ Platter,mixed barbecue kebab tikka platter for sharing,Pakistani,2090,Family,4
+Bahria Town Sample Budget Eatery 1,Bahria Town,31.372035,74.179458,Budget Eatery,Chicken Samosa 4 Pc,crispy chicken samosa snack,Snacks,200,Large,2
+Bahria Town Sample Budget Eatery 1,Bahria Town,31.372035,74.179458,Budget Eatery,Family Burger Deal,four burgers fries drinks family deal,Fast Food,1770,Family,4
+Bahria Town Sample Budget Eatery 1,Bahria Town,31.372035,74.179458,Budget Eatery,Dahi Bhallay,yogurt dahi bhallay chutney chaat masala,Snacks,170,Regular,1
+Bahria Town Sample Budget Eatery 1,Bahria Town,31.372035,74.179458,Budget Eatery,Large Pizza,large family chicken cheese pizza,Fast Food,1730,Family,4
+Bahria Town Sample Budget Eatery 1,Bahria Town,31.372035,74.179458,Budget Eatery,Paratha Roll,chicken paratha roll spicy sauce onion,Fast Food,190,Regular,1
+Bahria Town Sample Cafe 2,Bahria Town,31.374693,74.178788,Cafe,Chicken Wings 6 Pc,fried chicken wings spicy sauce,Fast Food,540,Large,2
+Bahria Town Sample Cafe 2,Bahria Town,31.374693,74.178788,Cafe,Cold Coffee,iced cold coffee milk cream,Drinks,430,Regular,1
+Bahria Town Sample Cafe 2,Bahria Town,31.374693,74.178788,Cafe,Cheesecake Slice,baked cheesecake slice sweet dessert,Desserts,600,Regular,1
+Bahria Town Sample Cafe 2,Bahria Town,31.374693,74.178788,Cafe,Chicken Samosa 4 Pc,crispy chicken samosa snack,Snacks,260,Large,2
+Bahria Town Sample Cafe 2,Bahria Town,31.374693,74.178788,Cafe,Family BBQ Platter,mixed barbecue kebab tikka platter for sharing,Pakistani,2770,Family,4
+Bahria Town Sample Cafe 2,Bahria Town,31.374693,74.178788,Cafe,Gol Gappay,crispy gol gappay tangy water chickpeas,Snacks,190,Regular,1
+Bahria Town Sample Cafe 2,Bahria Town,31.374693,74.178788,Cafe,Cold Drink 345ml,chilled soft drink can soda,Drinks,120,Small,1
+Bahria Town Sample Cafe 2,Bahria Town,31.374693,74.178788,Cafe,Fries,salted french fries ketchup,Snacks,220,Regular,1
+Bahria Town Sample Cafe 2,Bahria Town,31.374693,74.178788,Cafe,Chicken Manchurian,chicken manchurian sweet spicy sauce rice,Chinese,700,Regular,1
+Bahria Town Sample Cafe 2,Bahria Town,31.374693,74.178788,Cafe,Chicken Fried Rice,fried rice chicken egg vegetables,Chinese,480,Regular,1
+Bahria Town Sample Cafe 2,Bahria Town,31.374693,74.178788,Cafe,Family Chinese Platter,fried rice chowmein manchurian family platter,Chinese,2450,Family,4
+Bahria Town Sample Cafe 2,Bahria Town,31.374693,74.178788,Cafe,Pakora Plate,fried vegetable pakora mint chutney,Snacks,280,Large,2
+Bahria Town Sample Cafe 2,Bahria Town,31.374693,74.178788,Cafe,Chicken Chowmein,noodles chicken vegetables chowmein sauce,Chinese,590,Regular,1
+Bahria Town Sample Cafe 2,Bahria Town,31.374693,74.178788,Cafe,Samosa Chaat,samosa chaat yogurt chutney chickpeas,Snacks,240,Regular,1
+Bahria Town Sample Restaurant 3,Bahria Town,31.355888,74.184055,Restaurant,Cold Coffee,iced cold coffee milk cream,Drinks,420,Regular,1
+Bahria Town Sample Restaurant 3,Bahria Town,31.355888,74.184055,Restaurant,Chicken Fried Rice,fried rice chicken egg vegetables,Chinese,430,Regular,1
+Bahria Town Sample Restaurant 3,Bahria Town,31.355888,74.184055,Restaurant,Haleem,slow cooked wheat lentil and meat haleem,Pakistani,280,Regular,1
+Bahria Town Sample Restaurant 3,Bahria Town,31.355888,74.184055,Restaurant,Gol Gappay,crispy gol gappay tangy water chickpeas,Snacks,200,Regular,1
+Bahria Town Sample Restaurant 3,Bahria Town,31.355888,74.184055,Restaurant,Brownie with Ice Cream,chocolate brownie vanilla ice cream dessert,Desserts,530,Regular,1
+Bahria Town Sample Restaurant 3,Bahria Town,31.355888,74.184055,Restaurant,Mint Margarita,mint lemon soda refreshing drink,Drinks,210,Regular,1
+Bahria Town Sample Restaurant 3,Bahria Town,31.355888,74.184055,Restaurant,Pakora Plate,fried vegetable pakora mint chutney,Snacks,260,Large,2
+Bahria Town Sample Restaurant 3,Bahria Town,31.355888,74.184055,Restaurant,Chicken Biryani,spicy rice chicken biryani with raita,Pakistani,290,Regular,1
+Bahria Town Sample Restaurant 3,Bahria Town,31.355888,74.184055,Restaurant,Family BBQ Platter,mixed barbecue kebab tikka platter for sharing,Pakistani,2260,Family,4
+Bahria Town Sample Restaurant 3,Bahria Town,31.355888,74.184055,Restaurant,Spring Rolls,crispy vegetable chicken spring rolls,Chinese,340,Large,2
+Bahria Town Sample Restaurant 3,Bahria Town,31.355888,74.184055,Restaurant,Fresh Lime Soda,fresh lime soda sweet salty drink,Drinks,170,Regular,1
+Bahria Town Sample Restaurant 3,Bahria Town,31.355888,74.184055,Restaurant,Chicken Karahi Full,full chicken karahi for family sharing,Pakistani,2050,Family,4
+Bahria Town Sample Restaurant 3,Bahria Town,31.355888,74.184055,Restaurant,Fries,salted french fries ketchup,Snacks,170,Regular,1
+Bahria Town Sample Restaurant 3,Bahria Town,31.355888,74.184055,Restaurant,Chicken Corn Soup,chicken corn soup egg pepper,Chinese,240,Small,1
+Bahria Town Sample Fast Food Outlet 4,Bahria Town,31.370148,74.194102,Fast Food Outlet,Loaded Fries,fries cheese chicken sauce jalapeno loaded,Fast Food,400,Large,2
+Bahria Town Sample Fast Food Outlet 4,Bahria Town,31.370148,74.194102,Fast Food Outlet,Mutton Biryani,spicy mutton rice biryani with raita,Pakistani,390,Regular,1
+Bahria Town Sample Fast Food Outlet 4,Bahria Town,31.370148,74.194102,Fast Food Outlet,Samosa Chaat,samosa chaat yogurt chutney chickpeas,Snacks,210,Regular,1
+Bahria Town Sample Fast Food Outlet 4,Bahria Town,31.370148,74.194102,Fast Food Outlet,Haleem,slow cooked wheat lentil and meat haleem,Pakistani,260,Regular,1
+Bahria Town Sample Fast Food Outlet 4,Bahria Town,31.370148,74.194102,Fast Food Outlet,Kulfa,traditional kulfa ice cream nuts,Desserts,270,Regular,1
+Bahria Town Sample Fast Food Outlet 4,Bahria Town,31.370148,74.194102,Fast Food Outlet,Gol Gappay,crispy gol gappay tangy water chickpeas,Snacks,170,Regular,1
+Bahria Town Sample Fast Food Outlet 4,Bahria Town,31.370148,74.194102,Fast Food Outlet,Zinger Burger,crispy fried chicken burger with fries sauce,Fast Food,410,Regular,1
+Bahria Town Sample Fast Food Outlet 4,Bahria Town,31.370148,74.194102,Fast Food Outlet,Chicken Wings 6 Pc,fried chicken wings spicy sauce,Fast Food,560,Large,2
+Bahria Town Sample Fast Food Outlet 4,Bahria Town,31.370148,74.194102,Fast Food Outlet,Chicken Pulao,mild rice chicken pulao with salad,Pakistani,270,Regular,1
+Bahria Town Sample Fast Food Outlet 4,Bahria Town,31.370148,74.194102,Fast Food Outlet,Daal Chawal,lentil daal with boiled rice and salad,Pakistani,170,Regular,1
+Bahria Town Sample Fast Food Outlet 4,Bahria Town,31.370148,74.194102,Fast Food Outlet,Chicken Chowmein,noodles chicken vegetables chowmein sauce,Chinese,510,Regular,1
+Bahria Town Sample Fast Food Outlet 4,Bahria Town,31.370148,74.194102,Fast Food Outlet,Chicken Karahi Half,chicken karahi cooked in tomato ginger gravy,Pakistani,890,Large,2
+Bahria Town Sample Fast Food Outlet 4,Bahria Town,31.370148,74.194102,Fast Food Outlet,Family Burger Deal,four burgers fries drinks family deal,Fast Food,1930,Family,4
+Bahria Town Sample Fast Food Outlet 4,Bahria Town,31.370148,74.194102,Fast Food Outlet,Beef Smash Burger,beef burger cheese lettuce burger sauce,Fast Food,630,Regular,1

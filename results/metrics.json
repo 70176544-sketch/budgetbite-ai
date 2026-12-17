@@ -1,0 +1,10 @@
+{
+  "dataset_rows": 448,
+  "dataset_note": "Sample academic menu dataset. Prices are illustrative, not live.",
+  "category_model": "TF-IDF + Logistic Regression",
+  "category_test_accuracy": 0.7895,
+  "category_test_macro_f1": 0.5811,
+  "price_model": "Random Forest Regressor",
+  "price_test_mae_pkr": 145.45,
+  "price_test_r2": 0.7649
+}
